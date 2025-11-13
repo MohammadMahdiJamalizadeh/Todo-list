@@ -1,31 +1,57 @@
-# 📝 To-Do List Web App
+# 🧩 To-Do List Web App (Express + Vanilla JS)
 
-A clean and modern **To-Do List** web application built using **HTML, CSS, and Vanilla JavaScript**.  
-Users can **add, delete, mark as completed, and edit tasks (by double-clicking)**.  
-All data is automatically saved in **LocalStorage**, so tasks remain even after closing the browser.
+A simple **To-Do List** web application built with **Express.js (backend)** and **HTML/CSS/JS (frontend)**.  
+It demonstrates basic **REST API**, **middleware usage**, and **static file serving** in Express.
 
 ---
 
 ## ✨ Features
 - ➕ Add new tasks  
 - ✅ Mark tasks as completed  
-- ✏️ Edit tasks with **double-click**  
 - ❌ Delete tasks  
-- 💾 Persistent storage with LocalStorage  
-- 📱 Responsive and modern UI  
-- 🌈 Custom colors and Poppins font  
+- ✏️ Edit tasks (frontend only)  
+- 💾 In-memory backend storage (simulates persistence)  
+- 🔄 RESTful API endpoints: `GET`, `POST`, `PUT`, `DELETE`  
+- 📂 Served via Express static middleware (`public/`)  
+- 🚫 Custom 404 handling  
 
 ---
 
-## 🖼️ Preview
-<img width="1009" height="599" alt="image" src="https://github.com/user-attachments/assets/03bf4fd3-ac95-42fb-b228-741c31b9d0aa" />
+## 🗂 Project Structure
+todo-app/
+├── public/
+│ ├── index.html
+│ ├── style.css
+│ └── script.js
+├── app.js
+├── package.json
+└── .gitignore
 
+yaml
+Copy code
+
+---
+
+## ⚙️ API Endpoints
+
+| Method | Route | Description |
+|--------|-------|-------------|
+| `GET` | `/api/todos` | Get all todos |
+| `POST` | `/api/todos` | Add a new todo |
+| `PUT` | `/api/todos/:id` | Toggle completed state |
+| `DELETE` | `/api/todos/:id` | Remove a todo |
 
 ---
 
 ## 🚀 Getting Started
 
-### 1. Clone the repository
+### 1️⃣ Install dependencies
 ```bash
-git clone https://github.com/MohammadMahdiJamalizadeh/Todo-list
-cd todo-list
+npm install
+2️⃣ Start the server
+bash
+Copy code
+node app.js
+Server will run on:
+👉 http://localhost:3000
+
